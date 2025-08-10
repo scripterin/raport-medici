@@ -1,0 +1,12 @@
+{
+  "name": "bot-rapoarte",
+  "version": "1.0.0",
+  "description": "Bot Discord pentru rapoarte medici",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  }
+}
